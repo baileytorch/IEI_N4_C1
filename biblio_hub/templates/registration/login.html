@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Login</title>
+{% endblock %}
+
+{% block contenido %}
+
+<div class="row">
+  <div class="col"></div>
+
+  <div class="col">
+    <div class="card">
+      <div class="card-header">
+        <h3>Login</h3>
+      </div>
+
+      <div class="card-body">
+        <form method="post" action="{% url 'login' %}">
+          {% csrf_token %}
+
+          <div class="row">
+            <div class="col">
+              <label for="username" class="form-label">Nombre Usuario:</label><br>
+              <input class="form-crontol" type="text" id="username" name="username" required />
+            </div>
+          </div>
+          <br>
+
+          <div class="row">
+            <div class="col">
+              <label for="password" class="form-label">Contraseña:</label><br>
+              <input class="form-crontol" type="password" id="password" name="password" required />
+            </div>
+          </div>
+          <br>
+
+          {% if form.errors %}
+          <p>
+            Tu nombre de usuario y contraseña no coinciden. Inténtalo nuevamente.
+          </p>
+
+          <div class="error">{{ form.non_field_errors }}</div>
+
+          {% endif %}
+          <div class="row">
+            <div class="col">
+              <button type="submit" class="btn btn-primary">Login</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="card-footer text-muted">
+        <p><a href="{% url 'password_reset' %}">¿Olvidaste tu contraseña?</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col"></div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+<script>
+
+</script>
+{% endblock %}

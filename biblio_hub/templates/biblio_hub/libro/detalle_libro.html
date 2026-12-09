@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Detalle de Libro {{ libro.titulo}}</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Detalle de Libro: {{ libro.titulo}}</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+        <div class="card border-dark mb-3">
+            <div class="card-header">{{ libro.autor.nombre }}</div>
+            <div class="card-body">
+                <h4 class="card-title">{{ libro.titulo }}</h4>
+                <p class="card-text">{% if libro.sinopsis is not None %}{{ libro.sinopsis }}{% else %}--{% endif %}</p>
+                <ul>
+                    <li>Autor: {{ libro.autor.nombre }}</li>
+                    <li>Páginas: {% if libro.paginas %}{{ libro.paginas }}{% else %}--{% endif %}</li>
+                    <li>Género: {% if libro.subgenero %}{{ libro.subgenero }}{% else %}--{% endif %}</li>
+                </ul>
+                <div class="col">
+                    <a href="{% url 'actualizar_libro' libro.id %}" class="btn btn-success" title="Editar {{libro.titulo}}"><i class="bi bi-pencil-fill"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+{% endblock %}

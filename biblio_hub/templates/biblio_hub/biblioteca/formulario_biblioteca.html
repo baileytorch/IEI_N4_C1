@@ -1,0 +1,85 @@
+{% extends 'base.html' %} {% block titulo %}
+<title>Agregar Biblioteca</title>
+{% endblock %} {% block contenido %}
+<div class="row">
+  <div class="col">
+    <h3>Gestión Biblioteca</h3>
+  </div>
+</div>
+<br />
+
+<div class="row">
+  <form action="" method="post">
+    {% csrf_token %}
+
+      <div class="row">
+        <div class="col">
+          <label for="id_nombre" class="form-label">Nombre Biblioteca:</label>
+          {{ form.nombre }}
+        </div>
+      </div>
+      <br />
+
+      <div class="row">
+        <div class="col">
+          <label for="id_web" class="form-label">Página Web:</label>
+          {{ form.web }}
+        </div>
+      </div>
+      <br />
+
+      <div class="row">
+        <div class="col">
+          <label for="id_correo" class="form-label">Correo Contacto:</label>
+          {{ form.correo }}
+        </div>
+
+        <div class="col">
+          <label for="id_telefono" class="form-label">Teléfono Contacto:</label>
+          {{ form.telefono }}
+        </div>
+      </div>
+    <br />
+
+    <fieldset class="border p-3 rounded">
+        <legend class="float-none w-auto px-2 fs-5">Dirección</legend>
+      <div class="row">
+        <div class="col">
+          <label for="id_comuna" class="form-label">Comuna:</label>
+          {{ direccion_form.comuna }}
+        </div>
+
+        <div class="col">
+          <label for="id_calle" class="form-label">Calle:</label>
+          {{ direccion_form.calle }}
+        </div>
+      </div>
+      <br>
+      
+      <div class="row">
+        <div class="col">
+          <label for="id_numero" class="form-label">Número:</label>
+          {{ direccion_form.numero }}
+        </div>
+
+        <div class="col">
+          <label for="id_departamento" class="form-label">Departamento/Oficina:</label>
+          {{ direccion_form.departamento }}
+        </div>
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <div class="row">
+      <div class="col d-flex justify-content-end gap-2">
+        <button type="reset" class="btn btn-secondary">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Guardar</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+{% endblock %} {% block scritp %}
+<script></script>
+{% endblock %}

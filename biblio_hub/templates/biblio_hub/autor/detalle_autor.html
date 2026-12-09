@@ -1,0 +1,65 @@
+{% extends 'base.html' %} {% block titulo %}
+<title>Detalle de Autor {{ autor.nombre}}</title>
+{% endblock %} {% block contenido %}
+<div class="row">
+  <div class="col">
+    <h3>Detalle de Autor</h3>
+  </div>
+</div>
+<br />
+
+<div class="row">
+  <div class="col">
+    <div class="card border-dark mb-3">
+        <div class="card-header">{{ autor.nombre}}</div>
+
+        <div class="card-body">
+            <div class="row">
+                <div class="col">
+                    <label for="pseudonimo" class="form-label">Pseudónimo:</label>
+                    <input type="text" name="pseudonimo" id="pseudonimo" class="form-control" disabled value="{% if autor.pseudonimo %} {{ autor.pseudonimo }} {% else%} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="nacionalidad" class="form-label">Nacionalidad:</label>
+                    <input type="text" name="nacionalidad" id="nacionalidad" class="form-control" disabled value="{% if autor.nacionalidad.nacionalidad %} {{ autor.nacionalidad.nacionalidad }} {%else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+            <div class="row">
+                <div class="col">
+                    <label for="fecha_nacimiento" class="form-label">Fecha Nacimiento:</label>
+                    <input type="text" name="fecha_nacimiento" id="fecha_nacimiento" class="form-control" disabled value="{% if autor.fecha_nacimiento %} {{ autor.fecha_nacimiento }} {%else %} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="fecha_defuncion" class="form-label">Fecha Defunción:</label>
+                    <input type="text" name="fecha_defuncion" id="fecha_defuncion" class="form-control" disabled value="{% if autor.fecha_defuncion %} {{ autor.fecha_defuncion }} {%else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+            <div class="row">
+                <div class="col">
+                    <label for="biografia" class="form-label">Biografía:</label>
+                    <textarea cols="5" name="biografia" id="biografia" class="form-control" disabled value="{% if autor.biografia %} {{ autor.biografia }} {%else %} -- {% endif %}"></textarea>
+                </div>
+            </div>
+            <br>
+
+        <div class="col d-flex justify-content-end gap-2">
+            <a href="{% url 'listado_bibliotecas' %}" class="btn btn-primary">Volver <i class="bi bi-arrow-left-circle"></i></a>
+
+            <a href="{% url 'actualizar_biblioteca' autor.id %}"
+            class="btn btn-success" title="Editar {{autor.nombre}}">Editar <i class="bi bi-pencil-fill"></i
+            ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block scritp %} {% endblock %}

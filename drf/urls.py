@@ -42,6 +42,6 @@ urlpatterns = [
     path('logout/', auth_views.LogoutView.as_view(), name='logout'),
     # path('registro/', views.registro, name='registro'),
 
-    path("docs/", vista_esquema.with_ui("swagger"), name="swagger"),
+    path("swagger/", vista_esquema.with_ui("swagger"), name="swagger"),
     path("redoc/", vista_esquema.with_ui("redoc"), name="redoc"),
 ]

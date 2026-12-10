@@ -9,22 +9,17 @@ class FormularioGrupo(forms.ModelForm):
             "content_type__app_label", "codename"
         ),
         widget=forms.CheckboxSelectMultiple,
-        required=False,
-        label="Permisos"
+        required=False
     )
     usuarios = forms.ModelMultipleChoiceField(
-        queryset=mo.Usuario.objects.select_related("biblioteca")
-        .filter(is_active=True)
-        .order_by("last_name", "first_name"),
-        widget=forms.CheckboxSelectMultiple,
+        queryset=mo.Usuario.objects.all(),
         required=False,
-        label="Usuarios asignados",
+        widget=forms.CheckboxSelectMultiple
     )
 
     class Meta:
         model = Group
         fields = ["name", "permissions"]
-        labels = {"name": "Nombre del grupo"}
         widgets = {
             'name': forms.TextInput(
                 attrs={
@@ -36,6 +31,10 @@ class FormularioGrupo(forms.ModelForm):
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
+        self.fields['permissions'].queryset = Permission.objects.exclude(
+            content_type__app_label__in=[
+                'admin', 'auth', 'contenttypes', 'sessions']
+        )
         if self.instance.pk:
             self.fields["usuarios"].initial = self.instance.user_set.all()
 
@@ -303,6 +302,29 @@ class FormularioAutor(forms.ModelForm):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.fields['nacionalidad'].empty_label = '-- Selecciona una opción --'
+
+
+class GeneroForm(forms.ModelForm):
+    class Meta:
+        model = mo.Genero
+        fields = [
+            'genero',
+            'descripcion'
+        ]
+        widgets = {
+            'genero': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Género Literario...',
+                    'type': 'text'
+                }),
+            'descripcion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Descripción...',
+                    'type': 'text'
+                })
+        }
 
 
 class SubGeneroForm(forms.ModelForm):

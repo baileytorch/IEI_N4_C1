@@ -1,0 +1,169 @@
+{% extends 'base.html' %} {% block titulo %}
+<title>Gestión Parámetros</title>
+{% endblock %} {% block contenido %}
+<div class="row">
+  <div class="col">
+    <h3>Gestión Parámetros</h3>
+  </div>
+</div>
+<br />
+
+<div class="card theme-primary">
+  <div class="card-header">Estados</div>
+  <div class="card-body">
+    <h4 class="card-title">Gestión de Estados</h4>
+    <p class="card-text">Estado de los libros en inventario.</p>
+
+    <form action="" method="post">
+      {% csrf_token %}
+      <fieldset class="border p-3 rounded">
+        <legend class="float-none w-auto px-2 fs-5">Agregar Estado</legend>
+        <div class="row">
+          <div class="col">
+            <label for="id_estado" class="form-label">Estado:</label>
+            {{ estado_form.estado }}
+          </div>
+
+          <div class="col">
+            <label for="id_descripcion" class="form-label">Descripción:</label>
+            {{ estado_form.descripcion }}
+          </div>
+        </div>
+        <br />
+
+        <div class="row">
+          <div class="col d-flex justify-content-end gap-2">
+            <button type="reset" class="btn btn-secondary">Cancelar</button>
+            <button type="submit" name="submit_estado" class="btn btn-primary">Guardar</button>
+          </div>
+        </div>
+      </fieldset>
+    </form>
+    <br />
+
+    <table class="table table-striped table-hover" id="tabla_estados">
+      <thead>
+        <tr>
+          <th scope="col">Id</th>
+          <th scope="col">Estado</th>
+          <th scope="col">Descripción</th>
+          <th scope="col">Habilitado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for estado in estados %}
+        <tr>
+          <td scope="row">{{ estado.id }}</td>
+          <td>{{ estado.estado }}</td>
+          <td>{{ estado.descripcion }}</td>
+          <td>
+            {% if estado.habilitado %}Habilitado{% else %}Deshabilitado{% endif%}
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="4">No se han encontrado datos.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <th>Id</th>
+          <th>Estado</th>
+          <th>Descripción</th>
+          <th>Habilitado</th>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+<br>
+
+<div class="card theme-primary">
+  <div class="card-header">Ubicaciones</div>
+  <div class="card-body">
+    <h4 class="card-title">Gestión de Ubicaciones</h4>
+    <p class="card-text">Estante/Ubicación de los libros en inventario.</p>
+
+    <form action="" method="post">
+      {% csrf_token %}
+      <fieldset class="border p-3 rounded">
+        <legend class="float-none w-auto px-2 fs-5">Agregar Ubicación</legend>
+        <div class="row">
+          <div class="col">
+            <label for="id_codigo" class="form-label">Código:</label>
+            {{ ubicacion_form.codigo }}
+          </div>
+
+          <div class="col">
+            <label for="id_ubicacion" class="form-label">Ubicación:</label>
+            {{ ubicacion_form.ubicacion }}
+          </div>
+
+          <div class="col">
+            <label for="id_descripcion" class="form-label">Descripción:</label>
+            {{ ubicacion_form.descripcion }}
+          </div>
+        </div>
+        <br />
+
+        <div class="row">
+          <div class="col d-flex justify-content-end gap-2">
+            <button type="reset" class="btn btn-secondary">Cancelar</button>
+            <button type="submit" name="submit_ubicacion" class="btn btn-primary">Guardar</button>
+          </div>
+        </div>
+      </fieldset>
+    </form>
+    <br />
+
+    <table class="table table-striped table-hover" id="tabla_estados">
+      <thead>
+        <tr>
+          <th scope="col">Id</th>
+          <th scope="col">Código</th>
+          <th scope="col">Ubicación</th>
+          <th scope="col">Descripción</th>
+          <th scope="col">Habilitado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for ubicacion in ubicaciones %}
+        <tr>
+          <td scope="row">{{ ubicacion.id }}</td>
+          <td>{{ ubicacion.codigo }}</td>
+          <td>{{ ubicacion.ubicacion }}</td>
+          <td>{{ ubicacion.descripcion }}</td>
+          <td>
+            {% if ubicacion.habilitado %}Habilitado{% else %}Deshabilitado{% endif%}
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="5">No se han encontrado datos.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <th>Id</th>
+          <th>Código</th>
+          <th>Ubicación</th>
+          <th>Descripción</th>
+          <th>Habilitado</th>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+{% endblock %} {% block scritp %}
+<script>
+    // window.onload = function () {
+    //     new DataTable('#tabla_estados');
+    // }
+</script>
+{% endblock %}

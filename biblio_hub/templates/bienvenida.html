@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+    <title>Biblioteca Digital</title>
+{% endblock %}
+
+{% block contenido %}
+<main class="py-4 py-lg-5">
+    <section class="bg-light rounded-3 p-4 p-md-5 mb-5" aria-labelledby="welcome-title">
+        <div class="row align-items-center g-4 text-center text-lg-start">
+            <div class="col-lg-8">
+                <p class="text-primary fw-bold text-uppercase mb-2">📚 BiblioHub · Gestión bibliotecaria</p>
+                <h1 class="display-5 fw-bold mb-3" id="welcome-title">El Universo de tu biblioteca, en un solo lugar</h1>
+                <p class="text-secondary fs-5 mb-4">
+                    Organiza colecciones, personas y operaciones diarias con una plataforma pensada para
+                    mantener cada libro y cada préstamo bajo control.
+                </p>
+                <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+                    <a class="btn btn-primary btn-lg" href="{% url 'listado_libros' %}">
+                        Explorar libros <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                    </a>
+                    <a class="btn btn-outline-primary btn-lg" href="{% url 'listado_bibliotecas' %}">
+                        Conocer bibliotecas
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center" aria-hidden="true">
+                <i class="bi bi-book-half text-primary display-1"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-5" aria-labelledby="features-title">
+        <div class="text-center mb-4">
+            <p class="text-primary fw-bold text-uppercase mb-2">Una gestión más sencilla</p>
+            <h2 class="h2 fw-bold" id="features-title">Todo lo que necesitas para administrar tu colección</h2>
+            <p class="text-secondary mb-0">Conecta el catálogo con las personas, los ejemplares y su circulación.</p>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-journals text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Catálogo de libros</h3>
+                        <p class="text-secondary mb-0">Registra títulos, ediciones, idiomas, géneros y disponibilidad de cada ejemplar.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-pen text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Autores y editoriales</h3>
+                        <p class="text-secondary mb-0">Mantén los datos de autores y editoriales asociados a las publicaciones.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-arrow-left-right text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Préstamos y devoluciones</h3>
+                        <p class="text-secondary mb-0">Gestiona lectores, fechas de préstamo y retorno para dar seguimiento a la circulación.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-boxes text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Inventario y ubicaciones</h3>
+                        <p class="text-secondary mb-0">Controla copias, estado físico y ubicación para encontrar cada ejemplar con facilidad.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-tags text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Clasificación flexible</h3>
+                        <p class="text-secondary mb-0">Organiza el material por categorías y géneros para facilitar su consulta.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-xl-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body p-4">
+                        <i class="bi bi-building text-primary fs-3" aria-hidden="true"></i>
+                        <h3 class="h5 fw-bold mt-3">Una o varias bibliotecas</h3>
+                        <p class="text-secondary mb-0">Centraliza la información de bibliotecas y sus colecciones en una misma solución.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="rounded-3 bg-light p-4 p-md-5 text-center" aria-labelledby="start-title">
+        <h2 class="h3 fw-bold" id="start-title">Empieza por explorar la colección</h2>
+        <p class="text-secondary mb-4">Consulta los libros, autores y categorías registradas en BiblioHub.</p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+            <a class="btn btn-primary" href="{% url 'listado_libros' %}">Ver libros</a>
+            <a class="btn btn-outline-primary" href="{% url 'listado_autores' %}">Ver autores</a>
+            <a class="btn btn-outline-primary" href="{% url 'listado_categorias' %}">Ver categorías</a>
+        </div>
+    </section>
+</main>
+{% endblock %}

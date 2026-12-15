@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Listado de Editoriales</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Listado de Editoriales</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+        {% if perms.biblio_hub.add_editorial %}
+        <a href="{% url 'crear_editorial' %}" class="btn btn-primary">Agregar Editorial</a>
+        {% endif %}
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+        <table class="table table-striped table-hover" id="editoriales">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre Editorial</th>
+                    <th>Página Web</th>
+                    <th>Correo Contacto</th>
+                    <th>Teléfono</th>
+                    <th>Habilitado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for editorial in object_list %}
+                <tr>
+                    <td>{{ editorial.id }}</td>
+                    <td>{{ editorial.nombre }}</td>
+                    <td>{{ editorial.web }}</td>
+                    <td>{{ editorial.correo }}</td>
+                    <td>{{ editorial.telefono }}</td>
+                    <td>{% if editorial.habilitado %}Habilitado{% else %}Deshabilitado{% endif %}</td>
+                    <td class="text-center align-middle">
+                        <a href="{% url 'actualizar_editorial' editorial.id %}" class="btn btn-success btn-sm"
+                            title="Editar {{editorial.nombre}}"><i class="bi bi-pencil-fill"></i></a>
+                        <a href="{% url 'detalle_editorial' editorial.id %}" class="btn btn-info btn-sm"
+                            title="Detalle {{editorial.nombre}}"><i class="bi bi-eyeglasses"></i></a>
+                        <a href="{% url 'eliminar_editorial' editorial.id %}" class="btn btn-danger btn-sm"
+                            title="Eliminar {{editorial.nombre}}"><i class="bi bi-trash3-fill"></i></a>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="5">No se han encontrado datos.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <th>Id</th>
+                    <th>Nombre Editorial</th>
+                    <th>Página Web</th>
+                    <th>Correo Contacto</th>
+                    <th>Teléfono</th>
+                    <th>Habilitado</th>
+                    <th>Acciones</th>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+<script>
+    window.onload = function () {
+        new DataTable('#editoriales');
+    }
+</script>
+{% endblock %}

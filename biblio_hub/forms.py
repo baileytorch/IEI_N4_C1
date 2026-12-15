@@ -276,7 +276,7 @@ class FormularioAutor(forms.ModelForm):
                 }
             ),
             'fecha_nacimiento': forms.DateInput(
-                format=["%d/%m/%Y"],
+                format='%Y-%m-%d',
                 attrs={
                     'class': 'form-control',
                     'type': 'date',
@@ -284,7 +284,7 @@ class FormularioAutor(forms.ModelForm):
                 }
             ),
             'fecha_defuncion': forms.DateInput(
-                format=["%d/%m/%Y"],
+                format='%Y-%m-%d',
                 attrs={
                     'class': 'form-control',
                     'type': 'date',
@@ -358,8 +358,74 @@ class SubGeneroForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
         self.fields['genero'].empty_label = '-- Selecciona una opción --'
 
+class FormularioEditorial(forms.ModelForm):
+    class Meta:
+        model = mo.Editorial
+        fields = ['nombre', 'web', 'correo', 'telefono']
+        widgets = {
+            'nombre': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre Editorial...',
+                    'type': 'text'
+                }
+            ),
+            'web': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Página Web Editorial...',
+                    'type': 'text'
+                }
+            ),
+            'correo': forms.EmailInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Correo contacto...',
+                    'type': 'email'
+                }
+            ),
+            'telefono': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Teléfono contacto...',
+                    'type': 'text'
+                }
+            )
+        }
 
-class LibroForm(forms.ModelForm):
+
+class FormularioEdicion(forms.ModelForm):
+    class Meta:
+        model = mo.Edicion
+        fields = ['fecha_edicion', 'editorial', 'idioma']
+        widgets = {
+            'fecha_edicion': forms.DateInput(
+                format='%Y-%m-%d',
+                attrs={
+                    'class': 'form-control',
+                    'type': 'date',
+                    'placeholder': 'DD/MM/YYYY'
+                }
+            ),
+            'editorial': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+            'idioma': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            )
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['editorial'].empty_label = '-- Selecciona una opción --'
+        self.fields['idioma'].empty_label = '-- Selecciona una opción --'
+
+
+class FormularioLibro(forms.ModelForm):
     class Meta:
         model = mo.Libro
         fields = [
@@ -405,3 +471,95 @@ class LibroForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
         self.fields['autor'].empty_label = '-- Selecciona una opción --'
         self.fields['subgenero'].empty_label = '-- Selecciona una opción --'
+
+
+class FormularioEstado(forms.ModelForm):
+    class Meta:
+        model = mo.Estado
+        fields = ['estado', 'descripcion']
+        widgets = {
+            'estado': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Estado...',
+                    'type': 'text'
+                }
+            ),
+            'descripcion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Descripción...',
+                    'type': 'text'
+                }
+            )
+        }
+
+
+class FormularioUbicacion(forms.ModelForm):
+    class Meta:
+        model = mo.Ubicacion
+        fields = ['codigo', 'ubicacion', 'descripcion']
+        widgets = {
+            'codigo': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Código Ubicación...',
+                    'type': 'text'
+                }
+            ),
+            'ubicacion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Ubicación Física...',
+                    'type': 'text'
+                }
+            ),
+            'descripcion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Descripción...',
+                    'type': 'text'
+                }
+            )
+        }
+
+
+class FormularioInventario(forms.ModelForm):
+    class Meta:
+        model = mo.Inventario
+        fields = [
+            'libro',
+            'estado',
+            'ubicacion',
+            'gtin'
+        ]
+        widgets = {
+            'libro': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+            'estado': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+            'ubicacion': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+            'gtin': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Código Barras (GTIN)...',
+                    'type': 'text'
+                }
+            ),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['libro'].empty_label = '-- Selecciona una opción --'
+        self.fields['estado'].empty_label = '-- Selecciona una opción --'
+        self.fields['ubicacion'].empty_label = '-- Selecciona una opción --'

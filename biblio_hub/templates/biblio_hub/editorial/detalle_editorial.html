@@ -1,0 +1,82 @@
+{% extends 'base.html' %} {% block titulo %}
+<title>Detalle de Editorial {{ editorial.titulo}}</title>
+{% endblock %} {% block contenido %}
+<div class="row">
+  <div class="col">
+    <h3>Detalle de Editorial</h3>
+  </div>
+</div>
+<br />
+
+<div class="row">
+  <div class="col">
+    <div class="card border-dark mb-3">
+        <div class="card-header">{{ editorial.nombre}}</div>
+
+        <div class="card-body">
+            <div class="row">
+                <div class="col">
+                    <label for="web" class="form-label">Página Web:</label>
+                    <input type="text" name="web" id="web" class="form-control" disabled value="{% if editorial.web %} {{ editorial.web }} {% else%} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+            <div class="row">
+                <div class="col">
+                    <label for="correo" class="form-label">Correo Contacto:</label>
+                    <input type="text" name="correo" id="correo" class="form-control" disabled value="{% if editorial.correo %} {{ editorial.correo }} {%else %} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="telefono" class="form-label">Teléfono Contacto:</label>
+                    <input type="text" name="telefono" id="telefono" class="form-control" disabled value="{% if editorial.telefono %} {{ editorial.telefono }} {% else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+        <fieldset class="border p-3 rounded">
+            <legend class="float-none w-auto px-2 fs-5">Dirección</legend>
+
+            <div class="row">
+                <div class="col">
+                    <label for="comuna" class="form-label">Comuna:</label>
+                    <input type="text" name="comuna" id="comuna" class="form-control" disabled value="{% if editorial.direccion.comuna %} {{ editorial.direccion.comuna }} {% else %} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="calle" class="form-label">Calle:</label>
+                    <input type="text" name="calle" id="calle" class="form-control" disabled value="{% if editorial.direccion.calle %} {{ editorial.direccion.calle }} {% else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+            <div class="row">
+                <div class="col">
+                    <label for="numero" class="form-label">Número:</label>
+                    <input type="text" name="numero" id="numero" class="form-control" disabled value="{% if editorial.direccion.numero %} {{ editorial.direccion.numero }} {% else %} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="departamento" class="form-label">Departamento:</label>
+                    <input type="text" name="departamento" id="departamento" class="form-control" disabled value="{% if editorial.direccion.departamento %} {{ editorial.direccion.departamento }} {% else %} -- {% endif %}">
+                </div>
+            </div>
+        </fieldset>
+        <br>
+
+        <div class="col d-flex justify-content-end gap-2">
+            <a href="{% url 'listado_editoriales' %}" class="btn btn-primary">Volver <i class="bi bi-arrow-left-circle"></i></a>
+
+            <a href="{% url 'actualizar_editorial' editorial.id %}"
+            class="btn btn-success" title="Editar {{editorial.nombre}}">Editar <i class="bi bi-pencil-fill"></i
+            ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block scritp %} {% endblock %}

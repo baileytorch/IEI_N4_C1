@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block nombre %}
+<title>Eliminar Editorial {{ editorial.nombre}}</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Eliminar Editorial: {{ editorial.nombre }}</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+
+        <form method="post">{% csrf_token %}
+
+            <p>¿Está seguro de borrar la editorial "{{ editorial.nombre }}"?</p>
+
+            <input type="submit" class="btn btn-danger" value="Eliminar">
+        </form>
+    </div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+{% endblock %}

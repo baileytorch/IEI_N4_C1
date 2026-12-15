@@ -1,0 +1,57 @@
+{% extends 'base.html' %} {% block titulo %}
+<title>Detalle de Inventario {{ inventario.id}}</title>
+{% endblock %} {% block contenido %}
+<div class="row">
+  <div class="col">
+    <h3>Detalle de Inventario</h3>
+  </div>
+</div>
+<br />
+
+<div class="row">
+  <div class="col">
+    <div class="card border-dark mb-3">
+        <div class="card-header">Inventario: {{ inventario.libro.titulo }}</div>
+
+        <div class="card-body">
+            <div class="row">
+                <div class="col">
+                    <label for="libro" class="form-label">Libro:</label>
+                    <input type="text" name="libro" id="libro" class="form-control" disabled value="{% if inventario.libro.titulo %} {{ inventario.libro.titulo }} {% else%} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="estado" class="form-label">Estado:</label>
+                    <input type="text" name="estado" id="estado" class="form-control" disabled value="{% if inventario.estado %} {{ inventario.estado }} {% else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+            
+            <div class="row">
+                <div class="col">
+                    <label for="ubicacion" class="form-label">Ubicación:</label>
+                    <input type="text" name="ubicacion" id="ubicacion" class="form-control" disabled value="{% if inventario.ubicacion.ubicacion %} {{ inventario.ubicacion.ubicacion }} {% else%} -- {% endif %}">
+                </div>
+
+                <div class="col">
+                    <label for="gtin" class="form-label">GTIN:</label>
+                    <input type="text" name="gtin" id="gtin" class="form-control" disabled value="{% if inventario.gtin %} {{ inventario.gtin }} {% else %} -- {% endif %}">
+                </div>
+            </div>
+            <br />
+
+        <div class="col d-flex justify-content-end gap-2">
+            <a href="{% url 'listado_inventarios' %}" class="btn btn-primary">Volver <i class="bi bi-arrow-left-circle"></i></a>
+
+            <a href="{% url 'actualizar_inventario' inventario.id %}"
+            class="btn btn-success" title="Editar">Editar <i class="bi bi-pencil-fill"></i
+            ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block scritp %} {% endblock %}

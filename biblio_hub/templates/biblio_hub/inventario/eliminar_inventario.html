@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block nombre %}
+<title>Eliminar Inventario {{ inventario.id}}</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Eliminar Inventario: {{ inventario.libro.titulo }}</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+
+        <form method="post">{% csrf_token %}
+
+            <p>¿Está seguro de borrar el inventario "{{ inventario.id }} de {{ inventario.libro.titulo }}"?</p>
+
+            <input type="submit" class="btn btn-danger" value="Eliminar">
+        </form>
+    </div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+{% endblock %}

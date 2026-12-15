@@ -438,7 +438,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       ]
       ```
 
-    Donde _"pk"_ es el campo _id_ generado de manera automática por Django y _fields_ serán los atributos de nuestro modelo.
+      Donde _"pk"_ es el campo _id_ generado de manera automática por Django y _fields_ serán los atributos de nuestro modelo.
 
     Para cargar los datos en la tabla correspondiente, ejecutaremos el comando:
 
@@ -479,7 +479,9 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
     Django Rest Framework es una librería que contiene muchas herramientas que usaremos en nuestro desarrollo django, como los serializadores.
     Para instalarlo ejecutaremos el siguiente comando mediante terminal:
 
-        pip install djangorestframework
+      ```
+      pip install djangorestframework
+      ```
 
     Una vez que se ha instalado, debemos agregarlo a la lista de _INSTALLED_APPS_ en _settings.py_ de nuestro motor Django.
 
@@ -522,7 +524,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
         class MiClaseSerializer(serializers.ModelSerializer):
             class Meta:
                 model = models.MiClase
-                fields = ('__all__')
+                fields = '__all__'
                 # __all__ serializa todas los atributos de la clase/modelo
 
         class MiClase2Serializer(serializers.ModelSerializer):

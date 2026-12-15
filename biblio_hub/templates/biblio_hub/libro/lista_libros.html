@@ -14,7 +14,9 @@
 
 <div class="row">
     <div class="col">
+        {% if perms.biblio_hub.add_libro %}
         <a href="{% url 'crear_libro' %}" class="btn btn-primary">Agregar Libro</a>
+        {% endif %}
     </div>
 </div>
 <br>

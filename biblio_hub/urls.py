@@ -26,6 +26,11 @@ enrutador.register(r'prestamos', view_sets.PrestamoViewSet)
 urlpatterns = [
     path('', include(enrutador.urls)),
 
+    path('inicio', views.inicio, name='inicio'),
+
+    path('gestion/parametros', 
+         views.VistaParametros.as_view(), name='parametros'),
+
     path('grupo/listado_grupos', 
          views.ListadoGrupos.as_view(), name='listado_grupos'),
     path('grupo/crear_grupo', 
@@ -125,6 +130,28 @@ urlpatterns = [
     path('categoria/<int:pk>/eliminar_categoria',
          views.EliminarLibro.as_view(), name='eliminar_categoria'),
 
+    path('subcategoria/listado_subcategorias',
+         views.ListadoSubCategorias.as_view(), name='listado_subcategorias'),
+    path('subcategoria/crear_subcategoria',
+         views.CrearSubCategoria.as_view(), name='crear_subcategoria'),
+    path('subcategoria/<int:pk>/actualizar_subcategoria',
+         views.ActualizarSubCategoria.as_view(), name='actualizar_subcategoria'),
+    path('subcategoria/<int:pk>/detalle_subcategoria',
+         views.DetalleSubCategoria.as_view(), name='detalle_subcategoria'),
+    path('subcategoria/<int:pk>/eliminar_subcategoria',
+         views.EliminarSubCategoria.as_view(), name='eliminar_subcategoria'),
+
+    path('editorial/listado_editoriales',
+         views.ListadoEditoriales.as_view(), name='listado_editoriales'),
+    path('editorial/crear_editorial',
+         views.CrearEditorial.as_view(), name='crear_editorial'),
+    path('editorial/<int:pk>/actualizar_editorial',
+         views.ActualizarEditorial.as_view(), name='actualizar_editorial'),
+    path('editorial/<int:pk>/detalle_editorial',
+         views.DetalleEditorial.as_view(), name='detalle_editorial'),
+    path('editorial/<int:pk>/eliminar_editorial',
+         views.EliminarEditorial.as_view(), name='eliminar_editorial'),
+
     path('libro/listado_libros',
          views.ListadoLibros.as_view(), name='listado_libros'),
     path('libro/crear_libro', views.CrearLibro.as_view(), name='crear_libro'),
@@ -133,5 +160,16 @@ urlpatterns = [
     path('libro/<int:pk>/detalle_libro',
          views.DetalleLibro.as_view(), name='detalle_libro'),
     path('libro/<int:pk>/eliminar_libro',
-         views.EliminarLibro.as_view(), name='eliminar_libro')
+         views.EliminarLibro.as_view(), name='eliminar_libro'),
+
+    path('inventario/listado_inventarios',
+         views.ListadoInventarios.as_view(), name='listado_inventarios'),
+    path('inventario/crear_inventario',
+         views.CrearInventario.as_view(), name='crear_inventario'),
+    path('inventario/<int:pk>/actualizar_inventario',
+         views.ActualizarInventario.as_view(), name='actualizar_inventario'),
+    path('inventario/<int:pk>/detalle_inventario',
+         views.DetalleInventario.as_view(), name='detalle_inventario'),
+    path('inventario/<int:pk>/eliminar_inventario',
+         views.EliminarInventario.as_view(), name='eliminar_inventario'),
 ]

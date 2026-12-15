@@ -1,19 +1,22 @@
 from django.db import transaction
 from django.db.models import Prefetch
-from django.shortcuts import render
+from django.shortcuts import render, redirect
 from django.urls import reverse_lazy
 from django.contrib.auth.models import Group
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin
-# from rest_framework.authentication import SessionAuthentication
-from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
+from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView, TemplateView
 
 from . import models as mo
 from . import forms as fo
 
 
-@login_required
 def bienvenida(request):
+    return render(request, 'bienvenida.html')
+
+
+@login_required
+def inicio(request):
     return render(request, 'inicio.html')
 
 
@@ -22,8 +25,7 @@ class GroupBaseMixin(LoginRequiredMixin, PermissionRequiredMixin):
     context_object_name = "group"
 
 
-# class ListadoGrupos(GroupBaseMixin, ListView):
-class ListadoGrupos(ListView):
+class ListadoGrupos(GroupBaseMixin, ListView):
     permission_required = "auth.view_group"
     template_name = "biblio_hub/grupo/lista_grupos.html"
     context_object_name = "groups"
@@ -31,8 +33,7 @@ class ListadoGrupos(ListView):
         "permissions", "user_set").order_by("name")
 
 
-# class CrearGrupo(GroupBaseMixin, CreateView):
-class CrearGrupo(CreateView):
+class CrearGrupo(GroupBaseMixin, CreateView):
     permission_required = "auth.add_group"
     model = Group
     form_class = fo.FormularioGrupo
@@ -40,8 +41,7 @@ class CrearGrupo(CreateView):
     success_url = reverse_lazy("listado_grupos")
 
 
-# class ActualizarGrupo(GroupBaseMixin, UpdateView):
-class ActualizarGrupo(UpdateView):
+class ActualizarGrupo(GroupBaseMixin, UpdateView):
     permission_required = "auth.change_group"
     model = Group
     form_class = fo.FormularioGrupo
@@ -49,8 +49,7 @@ class ActualizarGrupo(UpdateView):
     success_url = reverse_lazy("listado_grupos")
 
 
-# class DetalleGrupo(GroupBaseMixin, DetailView):
-class DetalleGrupo(DetailView):
+class DetalleGrupo(GroupBaseMixin, DetailView):
     permission_required = "auth.view_group"
     model = Group
     template_name = "biblio_hub/grupo/detalle_grupo.html"
@@ -64,8 +63,7 @@ class DetalleGrupo(DetailView):
     )
 
 
-# class EliminarGrupo(GroupBaseMixin, DeleteView):
-class EliminarGrupo(DeleteView):
+class EliminarGrupo(GroupBaseMixin, DeleteView):
     permission_required = "auth.delete_group"
     model = Group
     template_name = 'biblio_hub/grupo/eliminar_grupo.html'
@@ -285,6 +283,7 @@ class CrearBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
 class ActualizarBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
     permission_required = 'biblio_hub.change_biblioteca'
     model = mo.Biblioteca
+    object: mo.Biblioteca
     form_class = fo.FormularioBiblioteca
     template_name = 'biblio_hub/biblioteca/formulario_biblioteca.html'
     success_url = reverse_lazy('listado_bibliotecas')
@@ -329,13 +328,12 @@ class EliminarBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, DeleteView
     success_url = reverse_lazy('listado_bibliotecas')
 
 
-class ListadoAutores(LoginRequiredMixin, PermissionRequiredMixin, ListView):
-    permission_required = 'biblio_hub.view_autor'
+class ListadoAutores(ListView):
     model = mo.Autor
     template_name = 'biblio_hub/autor/lista_autores.html'
 
 
-class CrearAutor(LoginRequiredMixin, PermissionRequiredMixin,CreateView):
+class CrearAutor(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
     permission_required = 'biblio_hub.add_autor'
     model = mo.Autor
     form_class = fo.FormularioAutor
@@ -351,7 +349,7 @@ class ActualizarAutor(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
     success_url = reverse_lazy('listado_autores')
 
 
-class DetalleAutor(LoginRequiredMixin, PermissionRequiredMixin,DetailView):
+class DetalleAutor(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
     permission_required = 'biblio_hub.view_autor'
     model = mo.Autor
     template_name = 'biblio_hub/autor/detalle_autor.html'
@@ -364,8 +362,7 @@ class EliminarAutor(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
     success_url = reverse_lazy('listado_autores')
 
 
-class ListadoCategorias(LoginRequiredMixin, PermissionRequiredMixin, ListView):
-    permission_required = 'biblio_hub.view_genero'
+class ListadoCategorias(ListView):
     model = mo.Genero
     template_name = 'biblio_hub/categoria/lista_categorias.html'
 
@@ -434,26 +431,190 @@ class EliminarSubCategoria(LoginRequiredMixin, PermissionRequiredMixin, DeleteVi
     success_url = reverse_lazy('listado_subcategorias')
 
 
-class ListadoLibros(LoginRequiredMixin, PermissionRequiredMixin, ListView):
-    permission_required = 'biblio_hub.view_libro'
+class ListadoEditoriales(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+    permission_required = 'biblio_hub.view_editorial'
+    model = mo.Editorial
+    template_name = 'biblio_hub/editorial/lista_editoriales.html'
+
+
+class CrearEditorial(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
+    permission_required = 'biblio_hub.add_editorial'
+    model = mo.Editorial
+    form_class = fo.FormularioEditorial
+    template_name = 'biblio_hub/editorial/formulario_editorial.html'
+    success_url = 'listado_bibliotecas'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        if self.request.POST:
+            context['direccion_form'] = fo.FormularioDireccion(
+                self.request.POST, prefix='dir')
+        else:
+            context['direccion_form'] = fo.FormularioDireccion(prefix='dir')
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        direccion_form = context['direccion_form']
+
+        if direccion_form.is_valid():
+            with transaction.atomic():
+                direccion = direccion_form.save()
+                form.instance.direccion = direccion
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
+
+
+class ActualizarEditorial(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_editorial'
+    model = mo.Editorial
+    object: mo.Editorial
+    form_class = fo.FormularioEditorial
+    template_name = 'biblio_hub/editorial/formulario_editorial.html'
+    success_url = reverse_lazy('listado_editoriales')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        if self.request.POST:
+            context['direccion_form'] = fo.FormularioDireccion(
+                self.request.POST,
+                instance=self.object.direccion,
+                prefix='dir'
+            )
+        else:
+            context['direccion_form'] = fo.FormularioDireccion(
+                instance=self.object.direccion,
+                prefix='dir'
+            )
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        direccion_form = context['direccion_form']
+
+        if direccion_form.is_valid():
+            with transaction.atomic():
+                direccion_form.save()
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
+
+
+class DetalleEditorial(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
+    permission_required = 'biblio_hub.view_editorial'
+    model = mo.Editorial
+    template_name = 'biblio_hub/editorial/detalle_editorial.html'
+
+
+class EliminarEditorial(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_editorial'
+    model = mo.Editorial
+    template_name = 'biblio_hub/editorial/eliminar_editorial.html'
+    success_url = reverse_lazy('listado_editoriales')
+
+
+class ListadoEdiciones(ListView):
+    model = mo.Edicion
+    template_name = 'biblio_hub/edicion/lista_libros.html'
+
+
+class CrearEdicion(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
+    permission_required = 'biblio_hub.add_edicion'
+    form_class = fo.FormularioEdicion
+    model = mo.Edicion
+    template_name = 'biblio_hub/edicion/formulario_edicion.html'
+    success_url = 'listado_ediciones'
+
+
+class ActualizarEdicion(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_edicion'
+    form_class = fo.FormularioEdicion
+    model = mo.Edicion
+    template_name = 'biblio_hub/edicion/formulario_edicion.html'
+    success_url = reverse_lazy('listado_ediciones')
+
+
+class DetalleEdicion(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
+    permission_required = 'biblio_hub.view_edicion'
+    model = mo.Edicion
+    template_name = 'biblio_hub/edicion/detalle_edicion.html'
+
+
+class EliminarEdicion(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_edicion'
+    model = mo.Edicion
+    template_name = 'biblio_hub/edicion/eliminar_edicion.html'
+    success_url = reverse_lazy('listado_ediciones')
+
+
+class ListadoLibros(ListView):
     model = mo.Libro
     template_name = 'biblio_hub/libro/lista_libros.html'
 
 
 class CrearLibro(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
     permission_required = 'biblio_hub.add_libro'
-    form_class = fo.LibroForm
+    form_class = fo.FormularioLibro
     model = mo.Libro
     template_name = 'biblio_hub/libro/formulario_libro.html'
-    success_url = 'listado_libros'
+    success_url = reverse_lazy('listado_libros')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        if self.request.POST:
+            context['edicion_form'] = fo.FormularioEdicion(
+                self.request.POST, prefix='edi')
+        else:
+            context['edicion_form'] = fo.FormularioEdicion(prefix='edi')
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        edicion_form = context['edicion_form']
+
+        if edicion_form.is_valid():
+            with transaction.atomic():
+                edicion = edicion_form.save()
+                form.instance.edicion = edicion
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
 
 
 class ActualizarLibro(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
     permission_required = 'biblio_hub.change_libro'
-    form_class = fo.LibroForm
+    form_class = fo.FormularioLibro
     model = mo.Libro
     template_name = 'biblio_hub/libro/formulario_libro.html'
     success_url = reverse_lazy('listado_libros')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        edicion = context['form'].instance.edicion
+        if self.request.POST:
+            context['edicion_form'] = fo.FormularioEdicion(
+                self.request.POST,
+                instance=edicion,
+                prefix='edi'
+            )
+        else:
+            context['edicion_form'] = fo.FormularioEdicion(
+                instance=edicion,
+                prefix='edi'
+            )
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        edicion_form = context['edicion_form']
+
+        if edicion_form.is_valid():
+            with transaction.atomic():
+                form.instance.edicion = edicion_form.save()
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
 
 
 class DetalleLibro(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
@@ -467,3 +628,94 @@ class EliminarLibro(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
     model = mo.Libro
     template_name = 'biblio_hub/libro/eliminar_libro.html'
     success_url = reverse_lazy('listado_libros')
+
+
+class ListadoInventarios(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+    permission_required = 'biblio_hub.view_inventario'
+    model = mo.Inventario
+    template_name = 'biblio_hub/inventario/lista_inventarios.html'
+
+
+class CrearInventario(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
+    permission_required = 'biblio_hub.add_inventario'
+    form_class = fo.FormularioInventario
+    model = mo.Inventario
+    template_name = 'biblio_hub/inventario/formulario_inventario.html'
+    success_url = reverse_lazy('listado_inventarios')
+
+
+class ActualizarInventario(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_inventario'
+    form_class = fo.FormularioInventario
+    model = mo.Inventario
+    template_name = 'biblio_hub/inventario/formulario_inventario.html'
+    success_url = reverse_lazy('listado_inventarios')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        edicion = context['form'].instance.edicion
+        if self.request.POST:
+            context['edicion_form'] = fo.FormularioEdicion(
+                self.request.POST,
+                instance=edicion,
+                prefix='edi'
+            )
+        else:
+            context['edicion_form'] = fo.FormularioEdicion(
+                instance=edicion,
+                prefix='edi'
+            )
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        edicion_form = context['edicion_form']
+
+        if edicion_form.is_valid():
+            with transaction.atomic():
+                form.instance.edicion = edicion_form.save()
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
+
+
+class DetalleInventario(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
+    permission_required = 'biblio_hub.view_inventario'
+    model = mo.Inventario
+    template_name = 'biblio_hub/inventario/detalle_inventario.html'
+
+
+class EliminarInventario(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_inventario'
+    model = mo.Inventario
+    template_name = 'biblio_hub/inventario/eliminar_inventario.html'
+    success_url = reverse_lazy('listado_inventarios')
+
+class VistaParametros(TemplateView):
+    template_name = 'biblio_hub/gestion/formulario_parametros.html'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context['estados'] = mo.Estado.objects.all()
+        context['ubicaciones'] = mo.Ubicacion.objects.all()
+
+        context.setdefault('estado_form', fo.FormularioEstado(prefix='estado'))
+        context.setdefault('ubicacion_form', fo.FormularioUbicacion(prefix='ubicacion'))
+        return context
+
+    def post(self, request, *args, **kwargs):
+        if 'submit_estado' in request.POST:
+            estado_form = fo.FormularioEstado(request.POST, prefix='estado')
+            if estado_form.is_valid():
+                estado_form.save()
+                return redirect('parametros')
+            return self.render_to_response(self.get_context_data(estado_form=estado_form))
+
+        elif 'submit_ubicacion' in request.POST:
+            ubicacion_form = fo.FormularioUbicacion(request.POST, prefix='ubicacion')
+            if ubicacion_form.is_valid():
+                ubicacion_form.save()
+                return redirect('parametros')
+            return self.render_to_response(self.get_context_data(ubicacion_form=ubicacion_form))
+
+        return redirect('parametros')

@@ -1,0 +1,142 @@
+[
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 1,
+		"fields": {
+			"nombre": "LOM Ediciones",
+			"web": "https://lom.cl",
+			"correo": "secretaria@lom.cl",
+			"telefono": "+56228606800",
+			"direccion": 1,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 2,
+		"fields": {
+			"nombre": "Editorial Universitaria",
+			"web": "https://www.universitaria.cl",
+			"correo": null,
+			"telefono": null,
+			"direccion": 2,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 3,
+		"fields": {
+			"nombre": "Editorial Planeta Chile",
+			"web": "https://www.planetadelibros.cl",
+			"correo": null,
+			"telefono": null,
+			"direccion": 3,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 4,
+		"fields": {
+			"nombre": "Penguin Random House Chile",
+			"web": "https://www.penguinlibros.com/cl/",
+			"correo": null,
+			"telefono": null,
+			"direccion": 4,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 5,
+		"fields": {
+			"nombre": "Ediciones UDP",
+			"web": "https://ediciones.udp.cl",
+			"correo": null,
+			"telefono": "+56226768030",
+			"direccion": 5,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 6,
+		"fields": {
+			"nombre": "Ediciones UC",
+			"web": null,
+			"correo": null,
+			"telefono": null,
+			"direccion": 6,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 7,
+		"fields": {
+			"nombre": "Ediciones Universidad de Valparaíso",
+			"web": null,
+			"correo": null,
+			"telefono": null,
+			"direccion": 7,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 8,
+		"fields": {
+			"nombre": "Editorial Catalonia",
+			"web": null,
+			"correo": null,
+			"telefono": null,
+			"direccion": 8,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 9,
+		"fields": {
+			"nombre": "Ediciones Universidad Alberto Hurtado",
+			"web": null,
+			"correo": null,
+			"telefono": null,
+			"direccion": 9,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.editorial",
+		"pk": 10,
+		"fields": {
+			"nombre": "Ediciones Universidad de Concepción",
+			"web": null,
+			"correo": null,
+			"telefono": null,
+			"direccion": 10,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	}
+]

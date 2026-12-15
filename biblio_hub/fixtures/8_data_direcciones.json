@@ -1,0 +1,132 @@
+[
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 1,
+		"fields": {
+			"comuna": 79,
+			"calle": "Concha y Toro",
+			"numero": "23",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 2,
+		"fields": {
+			"comuna": 79,
+			"calle": "Libertador Bernardo O'Higgins",
+			"numero": "1050",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 3,
+		"fields": {
+			"comuna": 101,
+			"calle": "Andrés Bello",
+			"numero": "2115",
+			"departamento": "Piso 8",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 4,
+		"fields": {
+			"comuna": 101,
+			"calle": "Andrés Bello",
+			"numero": "2299",
+			"departamento": "Piso 10",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 5,
+		"fields": {
+			"comuna": 79,
+			"calle": "Vergara",
+			"numero": "324",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 6,
+		"fields": {
+			"comuna": 96,
+			"calle": "Vicuña Mackenna",
+			"numero": "4860",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 7,
+		"fields": {
+			"comuna": 41,
+			"calle": "Errázuriz",
+			"numero": "1108",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 8,
+		"fields": {
+			"comuna": 101,
+			"calle": "Santa Isabel",
+			"numero": "1235",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 9,
+		"fields": {
+			"comuna": 79,
+			"calle": "Cienfuegos",
+			"numero": "41",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.direccion",
+		"pk": 10,
+		"fields": {
+			"comuna": 143,
+			"calle": "Víctor Lamas",
+			"numero": "1290",
+			"departamento": null,
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	}
+]

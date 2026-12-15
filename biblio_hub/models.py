@@ -78,7 +78,7 @@ class Direccion(models.Model):
     updated_at = models.DateTimeField(str_fecha_actualizacion,auto_now=True)
     
     def __str__(self):
-        return 'Comuna: ' + self.comuna + '\nCalle: ' + self.calle + '\nN°: ' + self.numero + '\nDpto/Oficina: ' + self.departamento
+        return f'Comuna: {self.comuna} \nCalle:  {self.calle} \nN°: {self.numero} \nDpto/Oficina: {self.departamento}'
     
     class Meta:
         db_table_comment = "Provincias de Chile, data de SUBDERE. Pertenece a una región específica."
@@ -195,7 +195,7 @@ class Edicion(models.Model):
     updated_at = models.DateTimeField(str_fecha_actualizacion,auto_now=True)
     
     def __str__(self):
-        return self.nombre
+        return self.fecha_edicion.strftime('%d/%m/%Y')
     
     class Meta:
         db_table_comment = "Data específica de una publicación realizada por una editorial."

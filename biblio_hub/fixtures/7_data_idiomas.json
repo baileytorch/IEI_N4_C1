@@ -1,0 +1,1722 @@
+[
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 1,
+		"fields": {
+			"idioma": "Aché",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 2,
+		"fields": {
+			"idioma": "Afar",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 3,
+		"fields": {
+			"idioma": "Afrikaans",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 4,
+		"fields": {
+			"idioma": "Akan",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 5,
+		"fields": {
+			"idioma": "Albanés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 6,
+		"fields": {
+			"idioma": "Alemán",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 7,
+		"fields": {
+			"idioma": "Amhárico",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 8,
+		"fields": {
+			"idioma": "Árabe",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 9,
+		"fields": {
+			"idioma": "Armenio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 10,
+		"fields": {
+			"idioma": "Asamés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 11,
+		"fields": {
+			"idioma": "Avar",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 12,
+		"fields": {
+			"idioma": "Aymara",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 13,
+		"fields": {
+			"idioma": "Azerí",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 14,
+		"fields": {
+			"idioma": "Balinés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 15,
+		"fields": {
+			"idioma": "Bambara",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 16,
+		"fields": {
+			"idioma": "Bashkir",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 17,
+		"fields": {
+			"idioma": "Bengalí",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 18,
+		"fields": {
+			"idioma": "Bielorruso",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 19,
+		"fields": {
+			"idioma": "Birmano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 20,
+		"fields": {
+			"idioma": "Bosnio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 21,
+		"fields": {
+			"idioma": "Búlgaro",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 22,
+		"fields": {
+			"idioma": "Buriato",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 23,
+		"fields": {
+			"idioma": "Catalán",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 24,
+		"fields": {
+			"idioma": "Cebuano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 25,
+		"fields": {
+			"idioma": "Checo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 26,
+		"fields": {
+			"idioma": "Chichewa",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 27,
+		"fields": {
+			"idioma": "Chino",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 28,
+		"fields": {
+			"idioma": "Chino cantonés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 29,
+		"fields": {
+			"idioma": "Coreano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 30,
+		"fields": {
+			"idioma": "Criollo haitiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 31,
+		"fields": {
+			"idioma": "Croata",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 32,
+		"fields": {
+			"idioma": "Danés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 33,
+		"fields": {
+			"idioma": "Dari",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 34,
+		"fields": {
+			"idioma": "Dogri",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 35,
+		"fields": {
+			"idioma": "Dzongkha",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 36,
+		"fields": {
+			"idioma": "Eslovaco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 37,
+		"fields": {
+			"idioma": "Esloveno",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 38,
+		"fields": {
+			"idioma": "Español",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 39,
+		"fields": {
+			"idioma": "Esperanto",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 40,
+		"fields": {
+			"idioma": "Estonio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 41,
+		"fields": {
+			"idioma": "Ewe",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 42,
+		"fields": {
+			"idioma": "Feroés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 43,
+		"fields": {
+			"idioma": "Finés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 44,
+		"fields": {
+			"idioma": "Francés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 45,
+		"fields": {
+			"idioma": "Frisón occidental",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 46,
+		"fields": {
+			"idioma": "Fula",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 47,
+		"fields": {
+			"idioma": "Gaélico escocés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 48,
+		"fields": {
+			"idioma": "Galés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 49,
+		"fields": {
+			"idioma": "Gallego",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 50,
+		"fields": {
+			"idioma": "Georgiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 51,
+		"fields": {
+			"idioma": "Griego",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 52,
+		"fields": {
+			"idioma": "Greenlandés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 53,
+		"fields": {
+			"idioma": "Guaraní",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 54,
+		"fields": {
+			"idioma": "Gujarati",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 55,
+		"fields": {
+			"idioma": "Hausa",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 56,
+		"fields": {
+			"idioma": "Hebreo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 57,
+		"fields": {
+			"idioma": "Hindi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 58,
+		"fields": {
+			"idioma": "Húngaro",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 59,
+		"fields": {
+			"idioma": "Igbo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 60,
+		"fields": {
+			"idioma": "Indonesio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 61,
+		"fields": {
+			"idioma": "Inglés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 62,
+		"fields": {
+			"idioma": "Inuktitut",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 63,
+		"fields": {
+			"idioma": "Irlandés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 64,
+		"fields": {
+			"idioma": "Islandés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 65,
+		"fields": {
+			"idioma": "Italiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 66,
+		"fields": {
+			"idioma": "Japonés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 67,
+		"fields": {
+			"idioma": "Javanés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 68,
+		"fields": {
+			"idioma": "Kannada",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 69,
+		"fields": {
+			"idioma": "Kashmiri",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 70,
+		"fields": {
+			"idioma": "Kazajo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 71,
+		"fields": {
+			"idioma": "Khmer",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 72,
+		"fields": {
+			"idioma": "Kikuyu",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 73,
+		"fields": {
+			"idioma": "Kinyarwanda",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 74,
+		"fields": {
+			"idioma": "Kirundi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 75,
+		"fields": {
+			"idioma": "Konkani",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 76,
+		"fields": {
+			"idioma": "Kurdo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 77,
+		"fields": {
+			"idioma": "Lao",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 78,
+		"fields": {
+			"idioma": "Latín",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 79,
+		"fields": {
+			"idioma": "Letón",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 80,
+		"fields": {
+			"idioma": "Lingala",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 81,
+		"fields": {
+			"idioma": "Lituano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 82,
+		"fields": {
+			"idioma": "Luganda",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 83,
+		"fields": {
+			"idioma": "Luxemburgués",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 84,
+		"fields": {
+			"idioma": "Macedonio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 85,
+		"fields": {
+			"idioma": "Maithili",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 86,
+		"fields": {
+			"idioma": "Malagasy",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 87,
+		"fields": {
+			"idioma": "Malayalam",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 88,
+		"fields": {
+			"idioma": "Malayo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 89,
+		"fields": {
+			"idioma": "Maltés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 90,
+		"fields": {
+			"idioma": "Manipuri",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 91,
+		"fields": {
+			"idioma": "Maorí",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 92,
+		"fields": {
+			"idioma": "Mapudungun",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 93,
+		"fields": {
+			"idioma": "Marathi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 94,
+		"fields": {
+			"idioma": "Mongol",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 95,
+		"fields": {
+			"idioma": "Náhuatl",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 96,
+		"fields": {
+			"idioma": "Neerlandés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 97,
+		"fields": {
+			"idioma": "Nepalí",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 98,
+		"fields": {
+			"idioma": "Noruego",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 99,
+		"fields": {
+			"idioma": "Occitano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 100,
+		"fields": {
+			"idioma": "Odia",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 101,
+		"fields": {
+			"idioma": "Oromo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 102,
+		"fields": {
+			"idioma": "Ossetio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 103,
+		"fields": {
+			"idioma": "Pashto",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 104,
+		"fields": {
+			"idioma": "Persa",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 105,
+		"fields": {
+			"idioma": "Polaco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 106,
+		"fields": {
+			"idioma": "Portugués",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 107,
+		"fields": {
+			"idioma": "Punjabi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 108,
+		"fields": {
+			"idioma": "Quechua",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 109,
+		"fields": {
+			"idioma": "Romanche",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 110,
+		"fields": {
+			"idioma": "Rumano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 111,
+		"fields": {
+			"idioma": "Ruso",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 112,
+		"fields": {
+			"idioma": "Sánscrito",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 113,
+		"fields": {
+			"idioma": "Santali",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 114,
+		"fields": {
+			"idioma": "Sardo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 115,
+		"fields": {
+			"idioma": "Serbio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 116,
+		"fields": {
+			"idioma": "Sesotho",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 117,
+		"fields": {
+			"idioma": "Setswana",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 118,
+		"fields": {
+			"idioma": "Shona",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 119,
+		"fields": {
+			"idioma": "Sindhi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 120,
+		"fields": {
+			"idioma": "Sinhala",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 121,
+		"fields": {
+			"idioma": "Somalí",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 122,
+		"fields": {
+			"idioma": "Sundanés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 123,
+		"fields": {
+			"idioma": "Suajili",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 124,
+		"fields": {
+			"idioma": "Sueco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 125,
+		"fields": {
+			"idioma": "Tagalo",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 126,
+		"fields": {
+			"idioma": "Tamil",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 127,
+		"fields": {
+			"idioma": "Tártaro",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 128,
+		"fields": {
+			"idioma": "Telugu",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 129,
+		"fields": {
+			"idioma": "Tailandés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 130,
+		"fields": {
+			"idioma": "Tibetano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 131,
+		"fields": {
+			"idioma": "Tigrinya",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 132,
+		"fields": {
+			"idioma": "Tok pisin",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 133,
+		"fields": {
+			"idioma": "Tsonga",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 134,
+		"fields": {
+			"idioma": "Turco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 135,
+		"fields": {
+			"idioma": "Turkmeno",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 136,
+		"fields": {
+			"idioma": "Ucraniano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 137,
+		"fields": {
+			"idioma": "Uigur",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 138,
+		"fields": {
+			"idioma": "Urdu",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 139,
+		"fields": {
+			"idioma": "Uzbeko",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 140,
+		"fields": {
+			"idioma": "Vietnamita",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 141,
+		"fields": {
+			"idioma": "Wolof",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 142,
+		"fields": {
+			"idioma": "Xhosa",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 143,
+		"fields": {
+			"idioma": "Yoruba",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 144,
+		"fields": {
+			"idioma": "Zulú",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 145,
+		"fields": {
+			"idioma": "Baluchi",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 146,
+		"fields": {
+			"idioma": "Vasco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 147,
+		"fields": {
+			"idioma": "Bemba",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 148,
+		"fields": {
+			"idioma": "Bikol",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 149,
+		"fields": {
+			"idioma": "Bretón",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 150,
+		"fields": {
+			"idioma": "Cornuallés",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 151,
+		"fields": {
+			"idioma": "Cree",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 152,
+		"fields": {
+			"idioma": "Fang",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 153,
+		"fields": {
+			"idioma": "Fiyiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 154,
+		"fields": {
+			"idioma": "Hokkien",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 155,
+		"fields": {
+			"idioma": "Kashubiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 156,
+		"fields": {
+			"idioma": "K'iche'",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 157,
+		"fields": {
+			"idioma": "Mandinka",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 158,
+		"fields": {
+			"idioma": "Mixteco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 159,
+		"fields": {
+			"idioma": "Ndebele",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 160,
+		"fields": {
+			"idioma": "Ojibwa",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 161,
+		"fields": {
+			"idioma": "Papiamento",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 162,
+		"fields": {
+			"idioma": "Rajasthani",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 163,
+		"fields": {
+			"idioma": "Sami septentrional",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 164,
+		"fields": {
+			"idioma": "Silesiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 165,
+		"fields": {
+			"idioma": "Sorbio",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 166,
+		"fields": {
+			"idioma": "Tahitiano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 167,
+		"fields": {
+			"idioma": "Tamasheq",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 168,
+		"fields": {
+			"idioma": "Tongano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 169,
+		"fields": {
+			"idioma": "Veneciano",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 170,
+		"fields": {
+			"idioma": "Maya yucateco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 171,
+		"fields": {
+			"idioma": "Zapoteco",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	},
+	{
+		"model": "biblio_hub.idioma",
+		"pk": 172,
+		"fields": {
+			"idioma": "Zarma",
+			"habilitado": true,
+			"created_at": "2026-10-15T00:00:00-03:00",
+			"updated_at": "2026-10-15T00:00:00-03:00"
+		}
+	}
+]

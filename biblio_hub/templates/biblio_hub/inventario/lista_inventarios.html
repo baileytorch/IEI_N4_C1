@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Listado de Inventarios</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Listado de Inventarios</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+        {% if perms.biblio_hub.add_inventario %}
+        <a href="{% url 'crear_inventario' %}" class="btn btn-primary">Agregar Inventario</a>
+        {% endif %}
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <div class="col">
+        <table class="table table-striped table-hover" id="editoriales">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Libro</th>
+                    <th>Estado</th>
+                    <th>Ubicación</th>
+                    <th>Habilitado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for inventario in object_list %}
+                <tr>
+                    <td>{{ inventario.id }}</td>
+                    <td>{{ inventario.libro.titulo }}</td>
+                    <td>{{ inventario.estado.estado }}</td>
+                    <td>{{ inventario.ubicacion.codigo }}</td>
+                    <td>{% if inventario.habilitado %}Habilitado{% else %}Deshabilitado{% endif %}</td>
+                    <td class="text-center align-middle">
+                        <a href="{% url 'actualizar_inventario' inventario.id %}" class="btn btn-success btn-sm"
+                            title="Editar"><i class="bi bi-pencil-fill"></i></a>
+                        <a href="{% url 'detalle_inventario' inventario.id %}" class="btn btn-info btn-sm"
+                            title="Detalle"><i class="bi bi-eyeglasses"></i></a>
+                        <a href="{% url 'eliminar_inventario' inventario.id %}" class="btn btn-danger btn-sm"
+                            title="Eliminar"><i class="bi bi-trash3-fill"></i></a>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="6">No se han encontrado datos.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <th>Id</th>
+                    <th>Libro</th>
+                    <th>Estado</th>
+                    <th>Ubicación</th>
+                    <th>Habilitado</th>
+                    <th>Acciones</th>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+<script>
+    window.onload = function () {
+        new DataTable('#editoriales');
+    }
+</script>
+{% endblock %}
